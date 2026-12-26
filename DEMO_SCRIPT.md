@@ -32,7 +32,7 @@
 ### 方式 B：交給 Antigravity `/browser` 代理執行
 
 在對話中輸入 `/browser`，並告訴代理：
-> 請打開 `file:///home/duke/Downloads/CVDL/YOLO-Compare.html`，依序按照 `DEMO_SCRIPT.md` 的第 1 到第 5 章執行，使用畫面上的 `data-demo` 元素與 `window.__demo` 控制字幕與聚光框，不要開啟錄影。
+> 請打開 `<path to>/YOLO-Compare.html`，依序按照 `DEMO_SCRIPT.md` 的第 1 到第 5 章執行，使用畫面上的 `data-demo` 元素與 `window.__demo` 控制字幕與聚光框，不要開啟錄影。
 
 ---
 
